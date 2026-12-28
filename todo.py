@@ -1,4 +1,4 @@
-tasks = ["Complete Git Task 7", "Prepare project report"]
+tasks = []
 
 def show_tasks():
     print("\nTo-Do List:")
