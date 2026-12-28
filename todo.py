@@ -1,9 +1,4 @@
-tasks = []
-
-def add_task():
-    task = input("Enter a task: ")
-    tasks.append(task)
-    print("Task added successfully!")
+tasks = ["Complete Git Task 7", "Prepare project report"]
 
 def show_tasks():
     print("\nTo-Do List:")
@@ -14,6 +9,4 @@ def show_tasks():
             print(f"{i}. {task}")
 
 print("To-Do List Manager")
-
-add_task()
 show_tasks()
